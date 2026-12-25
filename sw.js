@@ -1,7 +1,7 @@
 // Hors connexion. Ne met en cache que les fichiers de l'appli, jamais tes données.
 // Le cache d'abord ; une nouvelle version remplace l'ancienne à l'ouverture suivante.
 const PREFIXE = "mon-cycle-";
-const NOM = PREFIXE + "1.0.0-09c69732";
+const NOM = PREFIXE + "1.0.0-a18f9aab";
 const FICHIERS = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {
