@@ -156,3 +156,14 @@ nav button[aria-current] { background: var(--creme); color: var(--texte); font-w
 .etapes svg { width: 30px; height: 30px; vertical-align: middle; margin-left: 6px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .deux { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .deux .puce[aria-pressed="true"]::before { content: "✓ "; }
+
+/* Repères de fertilité (option) */
+.jour.fertile { border: 2px solid var(--fertile, #6F9A86); }
+.echantillon.fertile { border: 2px solid var(--fertile, #6F9A86); }
+.fleur { position: absolute; top: 1px; right: 4px; font-size: .7rem; color: var(--fertile, #6F9A86); }
+.fleur-legende { color: var(--fertile, #6F9A86); }
+.avis { margin: 8px 0; padding-left: 18px; font-size: .86rem; color: var(--doux); }
+.avis li { margin-bottom: 6px; }
+.carte .lune { font-size: .9rem; }
+
+.avis { text-align: left; }
